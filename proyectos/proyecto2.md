@@ -1,17 +1,13 @@
-# 🌍 Proyecto 2: Análisis de ubicación de centro de Gestión de residuos
+## Proyecto 2: Cartografía de distribución de mamíferos de la Marina Alta
 
-📌 **Descripción**  
-En esta práctica del módulo avanzado se planteó localizar parcelas agrícolas óptimas para instalar un centro de residuos, considerando tamaño, pendiente, accesibilidad y restricciones legales.
+*Elaboración cartográfica para una publicación sobre biodiversidad | 2026*
 
-🛠 **Tecnologías usadas**  
-- QGIS
+Elaboración de mapas de distribución de las diferentes especies de mamíferos presentes en la comarca de la Marina Alta (Alicante, España) mediante cuadrículas UTM de 3 × 3 km, diferenciando los registros oficiales de las observaciones personales y empleando una simbología homogénea adaptada a la publicación.
 
-⚙️**Proceso técnico**
-Se creó un modelo gráfico en QGIS que filtraba parcelas por uso, superficie y localización fuera de espacios protegidos. Posteriormente se aplicó un buffer de 300 m sobre carreteras principales y se calculó la pendiente media por parcela con un MDE. El modelo fue parametrizado para ajustar valores clave como distancia o umbral de pendiente.
+![Distribución de mamíferos](proyectos/imagenes/Miniatura/proyecto2.jpg)
 
-📈 **Resultado**
-Se generó una capa final con ubicaciones viables. El flujo diseñado es reutilizable y facilita la toma de decisiones basadas en datos geográficos.
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat)
+![Cartografía temática](https://img.shields.io/badge/Cartografía_temática-387C69?style=flat)
+![Biodiversidad](https://img.shields.io/badge/Biodiversidad-426E8C?style=flat)
 
-🗺️ **Imágenes del proyecto**  
-![Esquema](../proyectos/imagenes/Proyecto2_1.jpg)
-![Esquema](../proyectos/imagenes/Proyecto2_2.jpg)
+[Ver más detalles](proyectos/proyecto2)
