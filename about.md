@@ -4,11 +4,13 @@ layout: default
 ---
 # 👋 Sobre mí
 
-¡Hola! Soy Cristina, bióloga especializada en biodiversidad y conservación, con amplia experiencia profesional en gestión, manejo y conservación de fauna, así como en coordinación de equipos.
+¡Hola! Soy Cristina, bióloga especializada en biodiversidad y conservación, con amplia experiencia profesional en gestión y manejo de fauna, así como en coordinación de equipos.
 
 Mi perfil combina la biología con la especialización en Sistemas de Información Geográfica (SIG), análisis espacial y teledetección, con especial interés en las tecnologías geoespaciales de código abierto.
 
-Me interesa la aplicación de estas herramientas al estudio de la biodiversidad, la gestión ambiental y el análisis del territorio. En este portfolio recopilo proyectos que reflejan mis conocimientos, competencias técnicas y evolución profesional en el ámbito geoespacial.
+A través de mi formación especializada, he desarrollado proyectos prácticos de cartografía, análisis espacial, teledetección y gestión de bases de datos geoespaciales.
+
+Me interesa la aplicación de estas herramientas al estudio de la biodiversidad, la gestión ambiental y el análisis del territorio. En este portfolio recopilo proyectos académicos y personales que reflejan mis competencias técnicas y mi evolución en el ámbito geoespacial.
 
 ## 📚 Formación complementaria
 
