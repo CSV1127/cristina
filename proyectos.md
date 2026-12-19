@@ -36,7 +36,17 @@ Elaboración de mapas de distribución de las diferentes especies de mamíferos 
 
 📌 [Ver más detalles](proyectos/proyecto2)
 
-## Proyecto 3: Portal de datos con GeoNode
-![Datos Espaciales](proyectos/imagenes/Miniatura/proyecto3.jpg)
+## Proyecto 3: Análisis espacial de avistamientos de Vespa velutina en Île-de-France
+
+*Proyecto académico · Práctica de estadística espacial · Especies exóticas invasoras · 2026*
+
+Análisis de los patrones espaciales de avistamientos de Vespa velutina en la región de Île-de-France (Francia), mediante el estadístico Getis-Ord Gi* y el índice de Moran local, para identificar agrupaciones espaciales y zonas de concentración de registros.
+
+![Análisis espacial de Vespa velutina](proyectos/imagenes/Miniatura/vespa_velutina.png)
+
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat)
+![Estadística espacial](https://img.shields.io/badge/Estadística_espacial-426E8C?style=flat)
+![Getis-Ord](https://img.shields.io/badge/Getis--Ord-387C69?style=flat)
+![Moran local](https://img.shields.io/badge/Moran_local-235B96?style=flat)
 
 📌 [Ver más detalles](proyectos/proyecto3)
