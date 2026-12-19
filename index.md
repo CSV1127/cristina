@@ -37,5 +37,5 @@ Mi objetivo es integrar el conocimiento biológico y las tecnologías geoespacia
   [Ver proyecto](proyectos/proyecto3.md)
 
 ## 📬 Contacto
-📧 Email: formacion@geoinnova.org
-🔗 LinkedIn: [Tu Perfil](https://www.linkedin.com/school/geoinnova-formacion/)
+📧 Email: cristinasalaviciano@gmail.com
+🔗 LinkedIn: [Tu Perfil](https://www.linkedin.com/in/cristina-sala-viciano-4b237abb)
