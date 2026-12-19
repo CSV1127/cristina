@@ -3,6 +3,7 @@ Bióloga | SIG | Avifauna |
 Biodiversidad | Conservación | Tecnologías geoespaciales
 
 😄 Bienvenida a mi portfolio
+
 Soy bióloga especializada en biodiversidad y conservación, con formación en Sistemas de Información Geográfica, análisis espacial y teledetección.
 
 En este espacio recopilo proyectos académicos y personales que combinan las tecnologías geoespaciales con el estudio del medio ambiente y el territorio.
