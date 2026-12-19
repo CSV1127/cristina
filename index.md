@@ -28,13 +28,15 @@ Mi objetivo es integrar el conocimiento biológico y las tecnologías geoespacia
 ---
 ## 🗺️ Proyectos Destacados
 - **ANÁLISIS DE INUNDACIONES EN LA MARJAL DE PEGO-OLIVA (ALICANTE)**
+*Proyecto académico · Teledetección*
   [Ver proyecto](proyectos/proyecto1.md)
   
 - **CARTOGRAFÍA DE DISTRIBUCIÓN DE MAMÍFEROS DE LA MARINA ALTA (ALICANTE)**
   [Ver proyecto](proyectos/proyecto2.md)
 
-- **PORTAL DE DATOS ESPACIALES CON GEONODE**  
-  [Ver proyecto](proyectos/proyecto3.md)
+- **ANÁLISIS ESPACIAL DE AVISTAMIENTOS DE VESPA VELUTINA EN ÎLE-DE-FRANCE**
+  *Proyecto académico · Estadística espacial*
+   [Ver proyecto](proyectos/proyecto3.md)
 
 ## 📬 Contacto
 📧 Email: cristinasalaviciano@gmail.com
