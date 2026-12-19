@@ -4,7 +4,7 @@
 
 Elaboración de mapas de distribución de las diferentes especies de mamíferos presentes en la comarca de la Marina Alta (Alicante, España) mediante cuadrículas UTM de 3 × 3 km, diferenciando los registros oficiales de las observaciones personales y empleando una simbología homogénea adaptada a la publicación.
 
-![Distribución de mamíferos](proyectos/imagenes/Miniatura/proyecto2.jpg)
+![Distribución de mamíferos](proyectos/imagenes/Miniatura/Apodemus_sylvaticus.png)
 
 ![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat)
 ![Cartografía temática](https://img.shields.io/badge/Cartografía_temática-387C69?style=flat)
