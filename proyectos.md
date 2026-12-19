@@ -42,7 +42,7 @@ Elaboración de mapas de distribución de las diferentes especies de mamíferos 
 
 Análisis de los patrones espaciales de avistamientos de Vespa velutina en la región de Île-de-France (Francia), mediante el estadístico Getis-Ord Gi* y el índice de Moran local, para identificar agrupaciones espaciales y zonas de concentración de registros.
 
-![Análisis espacial de Vespa velutina](proyectos/imagenes/Miniatura/vespa_velutina.png)
+![Análisis espacial de Vespa velutina](proyectos/imagenes/Miniatura/vespa_velutina_img.png)
 
 ![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat)
 ![Estadística espacial](https://img.shields.io/badge/Estadística_espacial-426E8C?style=flat)
