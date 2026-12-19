@@ -30,7 +30,7 @@ Mi objetivo es integrar el conocimiento biológico y las tecnologías geoespacia
 - **ANÁLISIS DE INUNDACIONES EN LA MARJAL DE PEGO-OLIVA (ALICANTE)**
   [Ver proyecto](proyectos/proyecto1.md)
   
-- **ANÁLISIS DE UBICACIÓN DE CENTRO DE GESTIÓN DE RESIDUOS**  
+- **CARTOGRAFÍA DE DISTRIBUCIÓN DE MAMÍFEROS DE LA MARINA ALTA (ALICANTE)**
   [Ver proyecto](proyectos/proyecto2.md)
 
 - **PORTAL DE DATOS ESPACIALES CON GEONODE**  
