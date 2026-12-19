@@ -27,9 +27,9 @@ Mi objetivo es integrar el conocimiento biológico y las tecnologías geoespacia
 
 ---
 ## 🗺️ Proyectos Destacados
-- **ESPACIOS NATURALES DE LANZAROTE**  
+- **ANÁLISIS DE INUNDACIONES EN LA MARJAL DE PEGO-OLIVA (ALICANTE)**
   [Ver proyecto](proyectos/proyecto1.md)
-
+  
 - **ANÁLISIS DE UBICACIÓN DE CENTRO DE GESTIÓN DE RESIDUOS**  
   [Ver proyecto](proyectos/proyecto2.md)
 
