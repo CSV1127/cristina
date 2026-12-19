@@ -1,6 +1,6 @@
 # 🦅 Cristina 🦆
 Bióloga | SIG | Avifauna |
-Biodiversidad · Conservación · Tecnologías geoespaciales
+Biodiversidad | Conservación | Tecnologías geoespaciales
 
 😄 Bienvenida a mi portfolio
 Soy bióloga especializada en biodiversidad y conservación, con formación en Sistemas de Información Geográfica, análisis espacial y teledetección.
