@@ -20,8 +20,19 @@ Análisis multitemporal mediante imágenes Sentinel-2 para identificar las super
 
 📌 [Ver más detalles](proyectos/proyecto1)
 
-## Proyecto 2: Análisis de Ubiación de Centro de Gestión de residuos
-![Impacto Ambiental](proyectos/imagenes/Miniatura/proyecto2.jpg)
+## Proyecto 2: Cartografía de distribución de mamíferos de la Marina Alta
+
+*Elaboración cartográfica para una publicación sobre biodiversidad · 2026*
+
+Elaboración de mapas de distribución de las diferentes especies de mamíferos presentes en la comarca de la Marina Alta (Alicante, España) mediante cuadrículas UTM de 3 × 3 km, diferenciando los registros oficiales de las observaciones personales y empleando una simbología homogénea adaptada a la publicación.
+
+![Distribución de mamíferos](proyectos/imagenes/Miniatura/mamiferos_marina_alta.jpg)
+
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat)
+![Cartografía temática](https://img.shields.io/badge/Cartografía_temática-387C69?style=flat)
+![Biodiversidad](https://img.shields.io/badge/Biodiversidad-426E8C?style=flat)
+
+*Imagen ilustrativa de Apodemus sylvaticus. Fotografía original de Joan Sala. Cartografía de elaboración propia.*
 
 📌 [Ver más detalles](proyectos/proyecto2)
 
