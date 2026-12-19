@@ -1,5 +1,5 @@
 # 🦅 Cristina 🦆
-Bióloga | SIG | Avifauna
+Bióloga | SIG | Avifauna |
 Biodiversidad · Conservación · Tecnologías geoespaciales
 
 😄 Bienvenida a mi portfolio
